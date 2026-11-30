@@ -462,6 +462,28 @@ const CRANBERRY_SUPPLY_DRINK: IDish = {
     ]
 }
 
+const DRINK_COCOA_W_MILK: IDish = {
+    id: 'kids-15.18',
+    generalOutput: 200,
+    variants: [
+        {
+            id: 'kids-15.18.1',
+            name: 'Напиток "Какао на молоке"',
+            components: {
+                cocoa: 4,
+                milkAndFermentedMilkProducts: 100,
+                sugar: 20,
+            },
+            macronutrients: {
+                proteins: 1.69,
+                fats: 1.41,
+                carbohydrates: 9.82
+            },
+            caloricity: 57.53
+        }
+    ]
+}
+
 export const DRINKS_KINDERGARTEN_ARRAY: IDish[] = [
     TEA_W_SUGAR_V1,
     TEA_W_SUGAR_V2,
@@ -479,5 +501,6 @@ export const DRINKS_KINDERGARTEN_ARRAY: IDish[] = [
     ROSEHIP_DECOCTION,
     ROSEHIP_DECOCTION_W_SUGAR_V1,
     ROSEHIP_DECOCTION_W_SUGAR_V2,
-    CRANBERRY_SUPPLY_DRINK
+    CRANBERRY_SUPPLY_DRINK,
+    DRINK_COCOA_W_MILK
 ]

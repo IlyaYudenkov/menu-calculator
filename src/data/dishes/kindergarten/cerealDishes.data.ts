@@ -1316,6 +1316,29 @@ const MANNIK: IDish = {
     ]
 }
 
+const LIQUID_MILK_CORN_PORRIDGE: IDish = {
+    id: 'kids-4.36',
+    generalOutput: 200,
+    variants: [
+        {
+            id: 'kids-4.36.1',
+            name: 'Каша жидкая молочная кукурузная',
+            components: {
+                butter: 5,
+                cereals: 29.3,
+                milkAndFermentedMilkProducts: 137,
+                sugar: 5,
+            },
+            macronutrients: {
+                proteins: 3.14,
+                fats: 2.94,
+                carbohydrates: 16.84
+            },
+            caloricity: 107.49
+        }
+    ]
+}
+
 export const CEREAL_DISHES_KINDERGARTEN_ARRAY: IDish[] = [
     VISCOUS_MILK_BUCKWHEAT_PORRIDGE,
     VISCOUS_MILK_SEMOLINA_PORRIDGE,

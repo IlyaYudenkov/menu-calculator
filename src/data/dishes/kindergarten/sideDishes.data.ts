@@ -398,6 +398,29 @@ const STEWED_FRESH_CABBAGE: IDish = {
     ]
 }
 
+const STEWED_FRESH_CABBAGE_WO_TP: IDish = {
+    id: 'kids-12.18-1',
+    generalOutput: 150,
+    variants: [
+        {
+            id: 'kids-12.18.1-1',
+            name: 'Капуста тушеная (белокочанная свежая) без томата',
+            components: {
+                flourWheat: 2,
+                oil: 5,
+                sugar: 5,
+                vegetables: 191.5,
+            },
+            macronutrients: {
+                proteins: 1.61,
+                fats: 2.27,
+                carbohydrates: 7.22
+            },
+            caloricity: 58.74
+        }
+    ]
+}
+
 const CABBAGE_STEWED_W_APPLES: IDish = {
     id: 'kids-12.19',
     generalOutput: 150,
@@ -489,6 +512,7 @@ const COMPLEX_SIDE_DISH_V2: IDish = {
     ]
 }
 
+
 export const SIDE_DISHES_KINDERGARTEN_ARRAY: IDish[] = [
     CRUMBLY_BUCKWHEAT_PORRIDGE,
     CRUMBLY_PEARL_BARLEY_PORRIDGE,
@@ -508,6 +532,7 @@ export const SIDE_DISHES_KINDERGARTEN_ARRAY: IDish[] = [
     CARROTS_STEWED_WITH_APPLES,
     STEWED_FERMENTED_CABBAGE,
     STEWED_FRESH_CABBAGE,
+    STEWED_FRESH_CABBAGE_WO_TP,
     CABBAGE_STEWED_W_APPLES,
     CABBAGE_STEWED_W_CARROTS_IN_MILK,
     COMPLEX_SIDE_DISH_V1,
