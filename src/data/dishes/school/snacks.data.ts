@@ -2252,6 +2252,27 @@ const SALAD_ZAGADKA: IDish = {
     ]
 }
 
+const SALAD_W_PICKLED_CUCUMBERS_W_ONIONS: IDish = {
+    id: '1.74',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '1.74.1',
+            name: 'Салат из соленых огурцов с луком',
+            components: {
+                oil: 5, 
+                vegetables: 96
+            },
+            macronutrients: {
+                proteins: 0.9,
+                fats: 5.1,
+                carbohydrates: 2.7
+            },
+            caloricity: 62
+        }   
+    ]
+}
+
 
 export const SNACKS_ARRAY: IDish[] = [
     SANDWICH_W_BUTTER,
@@ -2328,5 +2349,6 @@ export const SNACKS_ARRAY: IDish[] = [
     SALAD_VESELYE_REBYATA,
     SALAD_CYPLENOK,
     SALAD_SNEGOPAD,
-    SALAD_ZAGADKA
+    SALAD_ZAGADKA,
+    SALAD_W_PICKLED_CUCUMBERS_W_ONIONS
 ]

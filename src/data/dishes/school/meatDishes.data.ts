@@ -20,7 +20,7 @@ const BOILED_MEAT: IDish = {
         },
         {
             id: '8.1.2',
-            name: 'Мясо отварное (говядина)',
+            name: 'Мясо отварное (свинина)',
             components: {
                 meat: 83,
                 vegetables: 4

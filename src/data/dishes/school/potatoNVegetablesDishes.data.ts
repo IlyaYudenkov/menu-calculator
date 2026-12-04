@@ -1206,6 +1206,28 @@ const VEGETABLES_IN_PORTIONS: IDish = {
     ]
 }
 
+const STEWED_POTATOES: IDish = {
+    id: '3.30',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '3.30.1',
+            name: 'Картофель тушеный',
+            components: {
+                oil: 7,
+                potato: 93,
+                vegetables: 16.5
+            },
+            macronutrients: {
+                proteins: 2,
+                fats: 6.5,
+                carbohydrates: 15.8
+            },
+            caloricity: 130.6
+        }
+    ]
+}
+
 export const POTATO_N_VEGETABLES_DISHES_ARRAY: IDish[] = [
     POTATO_IN_A_MILK,
     CARROTS_W_GREEN_PEAS_IN_MILK_SAUSE,
@@ -1235,5 +1257,6 @@ export const POTATO_N_VEGETABLES_DISHES_ARRAY: IDish[] = [
     ZUCCHINI_BAKED_W_SAUSE,
     PEPPER_STUFFED_W_VEGETABLES,
     PEPPER_STUFFED_W_VEGETABLES_N_RICE,
-    VEGETABLES_IN_PORTIONS
+    VEGETABLES_IN_PORTIONS,
+    STEWED_POTATOES
 ]

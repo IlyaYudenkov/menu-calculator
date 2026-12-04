@@ -535,6 +535,85 @@ const APPLE_DRINK: IDish = {
     ]
 }
 
+const JUICES: IDish = {
+    id: '13.16',
+    generalOutput: 200,
+    variants: [
+        {
+            id: '13.16.1',
+            name: 'Сок мультифруктовый',
+            components: {
+                juices: 200
+            },
+            macronutrients: {
+                proteins: 0.2,
+                fats: 0.2,
+                carbohydrates: 11
+            },
+            caloricity: 45
+        },
+        {
+            id: '13.16.2',
+            name: 'Сок яблочный',
+            components: {
+                juices: 200
+            },
+            macronutrients: {
+                proteins: 0.5,
+                fats: 0,
+                carbohydrates: 11
+            },
+            caloricity: 45
+        },
+        {
+            id: '13.16.3',
+            name: 'Сок апельсиновый',
+            components: {
+                juices: 200
+            },
+            macronutrients: {
+                proteins: 0.4,
+                fats: 0,
+                carbohydrates: 11
+            },
+            caloricity: 45
+        }
+    ]
+}
+
+const YOGURT: IDish = {
+    id: '13.17',
+    generalOutput: 200,
+    variants: [
+        {
+            id: '13.17.1',
+            name: 'Йогурт 2.5%',
+            components: {
+                milkAndFermentedMilkProducts: 200
+            },
+            macronutrients: {
+                proteins: 3,
+                fats: 2.5,
+                carbohydrates: 4.2
+            },
+            caloricity: 54
+        },
+        {
+            id: '13.17.1',
+            name: 'Йогурт 3.2%',
+            components: {
+                milkAndFermentedMilkProducts: 200
+            },
+            macronutrients: {
+                proteins: 5,
+                fats: 3.2,
+                carbohydrates: 3.5
+            },
+            caloricity: 68
+        }
+    ]
+}
+
 export const DRINKS_ARRAY: IDish[] = [
     TEA_W_SUGAR_OR_JAM_OR_HONEY,
     TEA_W_LEMON,
@@ -550,5 +629,7 @@ export const DRINKS_ARRAY: IDish[] = [
     ROSEHIP_FRUIT_DRINK,
     ORANGE_OR_TANGERIN_DRINK,
     FANTASTIC_DRINK,
-    APPLE_DRINK
+    APPLE_DRINK,
+    JUICES,
+    YOGURT
 ]
