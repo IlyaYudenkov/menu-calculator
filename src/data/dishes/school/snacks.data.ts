@@ -2260,7 +2260,7 @@ const SALAD_W_PICKLED_CUCUMBERS_W_ONIONS: IDish = {
             id: '1.74.1',
             name: 'Салат из соленых огурцов с луком',
             components: {
-                oil: 5, 
+                oil: 5,
                 vegetables: 96
             },
             macronutrients: {
@@ -2269,7 +2269,177 @@ const SALAD_W_PICKLED_CUCUMBERS_W_ONIONS: IDish = {
                 carbohydrates: 2.7
             },
             caloricity: 62
-        }   
+        }
+    ]
+}
+
+const BEETROOT_SALAD_W_EGG: IDish = {
+    id: '1.75',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '1.75.1',
+            name: 'Салат из свеклы с яйцом',
+            components: {
+                eggs: 40,
+                sourCream: 20,
+                vegetables: 40
+            },
+            macronutrients: {
+                proteins: 1.24,
+                fats: 4,
+                carbohydrates: 4.9
+            },
+            caloricity: 60
+        }
+    ]
+}
+
+const SALAD_LUCHIK: IDish = {
+    id: '1.76',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '1.76.1',
+            name: 'Салат "Лучик" со сметаной',
+            components: {
+                eggs: 10,
+                sourCream: 20,
+                vegetables: 71,
+            },
+            macronutrients: {
+                proteins: 2.1,
+                fats: 11.9,
+                carbohydrates: 6.2
+            },
+            caloricity: 140.3
+        },
+        {
+            id: '1.76.2',
+            name: 'Салат "Лучик" с майонезом',
+            components: {
+                eggs: 10,
+                mayonnaise: 20,
+                vegetables: 71,
+            },
+            macronutrients: {
+                proteins: 1.6,
+                fats: 14.9,
+                carbohydrates: 6.4
+            },
+            caloricity: 166.1
+        }
+    ]
+}
+
+const SALAD_OTLICHNIK: IDish = {
+    id: '1.77',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '1.77.1',
+            name: 'Салат "Отличник" со сметаной',
+            components: {
+                cheese: 10,
+                sourCream: 15,
+                vegetables: 76,
+            },
+            macronutrients: {
+                proteins: 6.2,
+                fats: 8.1,
+                carbohydrates: 8.2
+            },
+            caloricity: 130.7
+        },
+        {
+            id: '1.77.2',
+            name: 'Салат "Отличник" с маслом растительным',
+            components: {
+                cheese: 11.1,
+                oil: 5.6,
+                vegetables: 84.4,
+            },
+            macronutrients: {
+                proteins: 4.5,
+                fats: 8.5,
+                carbohydrates: 9
+            },
+            caloricity: 129.1
+        }
+    ]
+}
+
+const BEETROOT_SALAD_W_CHEESE: IDish = {
+    id: '1.78',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '1.78.1',
+            name: 'Салат из свеклы с сыром со сметаной',
+            components: {
+                cheese: 15,
+                sourCream: 15,
+                vegetables: 74.7
+            },
+            macronutrients: {
+                proteins: 5,
+                fats: 7.6,
+                carbohydrates: 6.4
+            },
+            caloricity: 114.3
+        },
+        {
+            id: '1.78.2',
+            name: 'Салат из свеклы с сыром с майонезом',
+            components: {
+                cheese: 15,
+                mayonnaise: 15,
+                vegetables: 74.7
+            },
+            macronutrients: {
+                proteins: 4.8,
+                fats: 13.4,
+                carbohydrates: 6.5
+            },
+            caloricity: 165.4
+        }
+    ]
+}
+
+const SALAD_SVETLACHOK: IDish = {
+    id: '1.79',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '1.79.1',
+            name: 'Салат "Светлячок" с маслом растительным',
+            components: {
+                cheese: 20.4,
+                oil: 10,
+                vegetables: 71
+            },
+            macronutrients: {
+                proteins: 6.9,
+                fats: 15.3,
+                carbohydrates: 7.5
+            },
+            caloricity: 196.4
+        },
+        {
+            id: '1.79.2',
+            name: 'Салат "Светлячок" с майонезом',
+            components: {
+                cheese: 20.4,
+                mayonnaise: 10,
+                vegetables: 71
+            },
+            macronutrients: {
+                proteins: 5.8,
+                fats: 17.3,
+                carbohydrates: 7.5
+            },
+            caloricity: 208.6
+        }
     ]
 }
 
@@ -2350,5 +2520,10 @@ export const SNACKS_ARRAY: IDish[] = [
     SALAD_CYPLENOK,
     SALAD_SNEGOPAD,
     SALAD_ZAGADKA,
-    SALAD_W_PICKLED_CUCUMBERS_W_ONIONS
+    SALAD_W_PICKLED_CUCUMBERS_W_ONIONS,
+    BEETROOT_SALAD_W_EGG,
+    SALAD_LUCHIK,
+    SALAD_OTLICHNIK,
+    BEETROOT_SALAD_W_CHEESE,
+    SALAD_SVETLACHOK
 ]

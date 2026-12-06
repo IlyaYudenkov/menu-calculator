@@ -3158,6 +3158,104 @@ const LIVER_PANCAKES_BAKED_W_CHEESE: IDish = {
     ]
 }
 
+const CUTLETS_VOSTORG: IDish = {
+    id: '8.45',
+    generalOutput: 75,
+    variants: [
+        {
+            id: '8.45.1',
+            name: 'Котлеты "Восторг"',
+            components: {
+                breadWheat: 15.05,
+                eggs: 1,
+                meat: 34,
+                oil: 3.5,
+                poultry: 20.6,
+                vegetables: 1.8
+            },
+            macronutrients: {
+                proteins: 8.9,
+                fats: 13.8,
+                carbohydrates: 8.6
+            },
+            caloricity: 204.2
+        }
+    ]
+}
+
+const CUTLETS_LAKOMKA: IDish = {
+    id: '8.46',
+    generalOutput: 80,
+    variants: [
+        {
+            id: '8.46.1',
+            name: 'Биточек "Лакомка"',
+            components: {
+                eggs: 10,
+                flourWheat: 4,
+                meat: 75,
+                oil: 5,
+                vegetables: 16,
+            },
+            macronutrients: {
+                proteins: 11.7,
+                fats: 28.1,
+                carbohydrates: 4.1
+            },
+            caloricity: 316.3
+        }
+    ]
+}
+
+const CHIBRIKI_KROHA: IDish = {
+    id: '8.47',
+    generalOutput: 50,
+    variants: [
+        {
+            id: '8.47.1',
+            name: 'Чибрики "Кроха"',
+            components: {
+                byProducts: 30,
+                cereals: 6,
+                meat: 15,
+                oil: 7,
+                vegetables: 14,
+            },
+            macronutrients: {
+                proteins: 8.4,
+                fats: 20.3,
+                carbohydrates: 7.4
+            },
+            caloricity: 161.7
+        }
+    ]
+}
+
+const CUTLET_ZACHETNIY: IDish = {
+    id: '8.48',
+    generalOutput: 75,
+    variants: [
+        {
+            id: '8.48.1',
+            name: 'Биточки "Зачётный"',
+            components: {
+                cheese: 6,
+                eggs: 9,
+                mayonnaise: 6,
+                meat: 70,
+                oil: 4.5,
+                potatoStarch: 6,
+            },
+            macronutrients: {
+                proteins: 13.9,
+                fats: 40,
+                carbohydrates: 6.2
+            },
+            caloricity: 446.7
+        }
+    ]
+}
+
 export const MEAT_DISHES_ARRAY: IDish[] = [
     BOILED_MEAT,
     BOILED_TONGUE,
@@ -3201,5 +3299,9 @@ export const MEAT_DISHES_ARRAY: IDish[] = [
     CUE_CARDS_ULIBKA,
     CHOPPED_NATURAL_CUTLET_NEJNAYA,
     CUTLETS_KLASSNIE,
-    LIVER_PANCAKES_BAKED_W_CHEESE
+    LIVER_PANCAKES_BAKED_W_CHEESE,
+    CUTLETS_VOSTORG,
+    CUTLETS_LAKOMKA,
+    CHIBRIKI_KROHA,
+    CUTLET_ZACHETNIY
 ]

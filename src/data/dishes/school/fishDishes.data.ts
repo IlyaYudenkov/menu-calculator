@@ -1176,6 +1176,91 @@ const OLADUSHKI_RYBNAYA_FANTAZIA: IDish = {
     ]
 }
 
+const FISH_W_VEGETABLES: IDish = {
+    id: '7.21',
+    generalOutput: 70,
+    variants: [
+        {
+            id: '7.21.1',
+            name: 'Рыба (треска) с овощами',
+            components: {
+                cheese: 10,
+                fish: 59.5,
+                flourWheat: 3,
+                oil: 7,
+                vegetables: 21
+            },
+            macronutrients: {
+                proteins: 13.6,
+                fats: 10.3,
+                carbohydrates: 4
+            },
+            caloricity: 163.1
+        },
+        {
+            id: '7.21.2',
+            name: 'Рыба (минтай, хек) с овощами',
+            components: {
+                cheese: 10,
+                fish: 57,
+                flourWheat: 3,
+                oil: 7,
+                vegetables: 21
+            },
+            macronutrients: {
+                proteins: 13.6,
+                fats: 10.3,
+                carbohydrates: 4
+            },
+            caloricity: 163.1
+        }
+    ]
+}
+
+const CUTLET_NEJNOST: IDish = {
+    id: '7.22',
+    generalOutput: 130,
+    variants: [
+        {
+            id: '7.22.1',
+            name: 'Биточек "Нежность" (на молоке)',
+            components: {
+                eggs: 6.2,
+                fish: 69.3,
+                flourWheat: 6.9,
+                poultry: 69.3,
+                milkAndFermentedMilkProducts: 8.7,
+                oil: 8.7,
+                vegetables: 20.8
+            },
+            macronutrients: {
+                proteins: 18.5,
+                fats: 14.5,
+                carbohydrates: 4.8
+            },
+            caloricity: 201.2
+        },
+        {
+            id: '7.22.2',
+            name: 'Биточек "Нежность" (на воде)',
+            components: {
+                eggs: 6.2,
+                fish: 69.3,
+                flourWheat: 6.9,
+                poultry: 69.3,
+                oil: 8.7,
+                vegetables: 20.8
+            },
+            macronutrients: {
+                proteins: 18.5,
+                fats: 14.5,
+                carbohydrates: 4.8
+            },
+            caloricity: 201.2
+        }
+    ]
+}
+
 export const FISH_DISHES_ARRAY: IDish[] = [
     BOILED_FISH,
     POACHED_FISH,
@@ -1194,5 +1279,7 @@ export const FISH_DISHES_ARRAY: IDish[] = [
     FISH_CUTLET_FANTAZIA,
     FISH_SAUSAGES,
     FISH_NUGGETS,
-    OLADUSHKI_RYBNAYA_FANTAZIA
+    OLADUSHKI_RYBNAYA_FANTAZIA,
+    FISH_W_VEGETABLES,
+    CUTLET_NEJNOST
 ]

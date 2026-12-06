@@ -1058,6 +1058,27 @@ const VEGETABLES_STEW: IDish = {
     ]
 }
 
+const BULGUR: IDish = {
+    id: '10.24',
+    generalOutput: 200,
+    variants: [
+        {
+            id: '10.24.1',
+            name: 'Булгур',
+            components: {
+                butter: 7,
+                cereals: 77.6
+            },
+            macronutrients: {
+                proteins: 4.4,
+                fats: 2.7,
+                carbohydrates: 20.5
+            },
+            caloricity: 139.6
+        }
+    ]
+}
+
 export const SIDE_DISHES_ARRAY = [
     CRUMBLY_PORRIDGE,
     VISCOUS_PORRIDGE,
@@ -1081,5 +1102,6 @@ export const SIDE_DISHES_ARRAY = [
     STEWED_CABBAGE_W_APPLES,
     FRIED_CABBAGE,
     BEETROOT_STEWED_IN_SOUR_CREAM,
-    VEGETABLES_STEW
+    VEGETABLES_STEW,
+    BULGUR
 ]

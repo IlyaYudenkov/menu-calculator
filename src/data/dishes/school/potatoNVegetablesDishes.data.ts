@@ -1228,6 +1228,45 @@ const STEWED_POTATOES: IDish = {
     ]
 }
 
+const BAKED_POTATOES_W_CHEESE_CRUST: IDish = {
+    id: '3.31',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '3.31.1',
+            name: 'Картофель, запеченный под сырной корочкой с майонезом',
+            components: {
+                cheese: 5,
+                mayonnaise: 5,
+                oil: 3.5,
+                potato: 100,
+            },
+            macronutrients: {
+                proteins: 3.7,
+                fats: 9.1,
+                carbohydrates: 14
+            },
+            caloricity: 134.9
+        },
+        {
+            id: '3.31.2',
+            name: 'Картофель, запеченный под сырной корочкой со сметаной',
+            components: {
+                cheese: 5,
+                oil: 3.5,
+                potato: 100,
+                sourCream: 5
+            },
+            macronutrients: {
+                proteins: 3.7,
+                fats: 9.1,
+                carbohydrates: 14
+            },
+            caloricity: 134.9
+        }
+    ]
+}
+
 export const POTATO_N_VEGETABLES_DISHES_ARRAY: IDish[] = [
     POTATO_IN_A_MILK,
     CARROTS_W_GREEN_PEAS_IN_MILK_SAUSE,
@@ -1258,5 +1297,6 @@ export const POTATO_N_VEGETABLES_DISHES_ARRAY: IDish[] = [
     PEPPER_STUFFED_W_VEGETABLES,
     PEPPER_STUFFED_W_VEGETABLES_N_RICE,
     VEGETABLES_IN_PORTIONS,
-    STEWED_POTATOES
+    STEWED_POTATOES,
+    BAKED_POTATOES_W_CHEESE_CRUST
 ]

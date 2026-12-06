@@ -59,6 +59,20 @@ const TEA_W_SUGAR_OR_JAM_OR_HONEY: IDish = {
                 carbohydrates: 6
             },
             caloricity: 24
+        },
+        {
+            id: '13.1.5',
+            name: 'Чай с сахаром (с пониженным содержанием сахара)',
+            components: {
+                tea: 1,
+                sugar: 10
+            },
+            macronutrients: {
+                proteins: 0.1,
+                fats: 0.02,
+                carbohydrates: 5
+            },
+            caloricity: 20.5
         }
     ]
 }
@@ -81,6 +95,21 @@ const TEA_W_LEMON: IDish = {
                 carbohydrates: 7.4
             },
             caloricity: 29
+        },
+        {
+            id: '13.2.2',
+            name: 'Чай с лимоном (с пониженным содержанием сахара)',
+            components: {
+                fruits: 7,
+                tea: 0.9,
+                sugar: 13
+            },
+            macronutrients: {
+                proteins: 0.125,
+                fats: 0.025,
+                carbohydrates: 6
+            },
+            caloricity: 25.8
         }
     ]
 }
@@ -103,6 +132,21 @@ const TEA_W_MILK: IDish = {
                 carbohydrates: 8.7
             },
             caloricity: 44
+        },
+        {
+            id: '13.3.2',
+            name: 'Чай с молоком (с пониженным содержанием сахара)',
+            components: {
+                milkAndFermentedMilkProducts: 50,
+                tea: 0.9,
+                sugar: 10
+            },
+            macronutrients: {
+                proteins: 0.75,
+                fats: 0.7,
+                carbohydrates: 8.6
+            },
+            caloricity: 42
         }
     ]
 }
@@ -201,7 +245,7 @@ const COCOA_W_MILK: IDish = {
             caloricity: 67
         },
         {
-            id: '13.6.1',
+            id: '13.6.2',
             name: 'Какао с молоком концентрированным',
             components: {
                 cocoa: 4,
@@ -214,6 +258,36 @@ const COCOA_W_MILK: IDish = {
                 carbohydrates: 11.7
             },
             caloricity: 67
+        },
+        {
+            id: '13.6.3',
+            name: 'Какао с молоком (с пониженным содержанием сахара)',
+            components: {
+                cocoa: 4,
+                milkAndFermentedMilkProducts: 100,
+                sugar: 15
+            },
+            macronutrients: {
+                proteins: 1.9,
+                fats: 1.95,
+                carbohydrates: 10.35
+            },
+            caloricity: 66.5
+        },
+        {
+            id: '13.6.4',
+            name: 'Какао с молоком концентрированным (с пониженным содержанием сахара)',
+            components: {
+                cocoa: 4,
+                milkAndFermentedMilkProducts: 29,
+                sugar: 15
+            },
+            macronutrients: {
+                proteins: 1.9,
+                fats: 1.95,
+                carbohydrates: 10.35
+            },
+            caloricity: 66.5
         },
     ]
 }
@@ -599,7 +673,7 @@ const YOGURT: IDish = {
             caloricity: 54
         },
         {
-            id: '13.17.1',
+            id: '13.17.2',
             name: 'Йогурт 3.2%',
             components: {
                 milkAndFermentedMilkProducts: 200
@@ -611,6 +685,115 @@ const YOGURT: IDish = {
             },
             caloricity: 68
         }
+    ]
+}
+
+const DRINK_YABLOCHKO: IDish = {
+    id: '13.18',
+    generalOutput: 200,
+    variants: [
+        {
+            id: '13.18.1',
+            name: 'Напиток "Яблочко"',
+            components: {
+                fruits: 30,
+                sugar: 20
+            },
+            macronutrients: {
+                proteins: 0.05,
+                fats: 0.05,
+                carbohydrates: 9.26
+            },
+            caloricity: 37.9
+        },
+
+    ]
+}
+
+const JELLY_JURAVINA: IDish = {
+    id: '13.19',
+    generalOutput: 200,
+    variants: [
+        {
+            id: '13.19.1',
+            name: 'Кисель "Журавина"',
+            components: {
+                confectioneryProducts: 30,
+                potatoStarch: 6,
+                sugar: 5
+            },
+            macronutrients: {
+                proteins: 0,
+                fats: 0,
+                carbohydrates: 33.5
+            },
+            caloricity: 132
+        },
+
+    ]
+}
+
+const TEA_VITAMINNIY: IDish = {
+    id: '13.20',
+    generalOutput: 200,
+    variants: [
+        {
+            id: '13.20.1',
+            name: 'Чай "Витаминный"',
+            components: {
+                confectioneryProducts: 15,
+                tea: 0.9
+            },
+            macronutrients: {
+                proteins: 0,
+                fats: 0,
+                carbohydrates: 5.4
+            },
+            caloricity: 21
+        },
+
+    ]
+}
+
+const FRESH_APPLES_COMPOTE_W_ROSEHIP_SYRUP: IDish = {
+    id: '13.21',
+    generalOutput: 200,
+    variants: [
+        {
+            id: '13.21.1',
+            name: 'Компот из свежих яблок с сиропом шиповника',
+            components: {
+                confectioneryProducts: 30,
+                fruits: 40,
+            },
+            macronutrients: {
+                proteins: 0.08,
+                fats: 0.08,
+                carbohydrates: 12.75
+            },
+            caloricity: 51.6
+        },
+    ]
+}
+
+const DRINK_ZORKA: IDish = {
+    id: '13.22',
+    generalOutput: 200,
+    variants: [
+        {
+            id: '13.22.1',
+            name: 'Напиток "Зорька"',
+            components: {
+                confectioneryProducts: 30,
+                sugar: 5
+            },
+            macronutrients: {
+                proteins: 0,
+                fats: 0,
+                carbohydrates: 14.75
+            },
+            caloricity: 105
+        },
     ]
 }
 
@@ -631,5 +814,10 @@ export const DRINKS_ARRAY: IDish[] = [
     FANTASTIC_DRINK,
     APPLE_DRINK,
     JUICES,
-    YOGURT
+    YOGURT,
+    DRINK_YABLOCHKO,
+    JELLY_JURAVINA,
+    TEA_VITAMINNIY,
+    FRESH_APPLES_COMPOTE_W_ROSEHIP_SYRUP,
+    DRINK_ZORKA
 ]

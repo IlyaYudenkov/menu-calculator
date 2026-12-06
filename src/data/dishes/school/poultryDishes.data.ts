@@ -1153,6 +1153,52 @@ const CUE_CARDS_ULIBKA: IDish = {
     ]
 }
 
+const NUGGETS_SHKOLNIYE: IDish = {
+    id: '9.26',
+    generalOutput: 50,
+    variants: [
+        {
+            id: '9.26.1',
+            name: 'Наггетсы школьные',
+            components: {
+                breadWheat: 10,
+                eggs: 4,
+                oil: 4.2,
+                poultry: 49,
+            },
+            macronutrients: {
+                proteins: 19.2,
+                fats: 21.6,
+                carbohydrates: 7.6
+            },
+            caloricity: 271.1
+        },
+    ]
+}
+
+const POULTRY_IN_CHEESE: IDish = {
+    id: '9.27',
+    generalOutput: 65,
+    variants: [
+        {
+            id: '9.27.1',
+            name: 'Птица в сыре',
+            components: {
+                cheese: 20,
+                eggs: 10,
+                oil: 8,
+                poultry: 47,
+            },
+            macronutrients: {
+                proteins: 20.4,
+                fats: 18.2,
+                carbohydrates: 0.1
+            },
+            caloricity: 245.5
+        },
+    ]
+}
+
 export const POULTRY_DISHES_ARRAY = [
     BOILED_POULTRY,
     FRIED_POULTRY,
@@ -1176,5 +1222,7 @@ export const POULTRY_DISHES_ARRAY = [
     POULTRY_FILLET_SMAK,
     CUTLET_KVETKA,
     CUE_CARDS_CUTLETS_SECRET,
-    CUE_CARDS_ULIBKA
+    CUE_CARDS_ULIBKA,
+    NUGGETS_SHKOLNIYE,
+    POULTRY_IN_CHEESE
 ]

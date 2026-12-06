@@ -2750,6 +2750,152 @@ const VATRUSHKA_BELORUSSKAYA: IDish = {
     ]
 }
 
+const BULOCHKA_AROMATNAYA: IDish = {
+    id: '14.23',
+    generalOutput: 75,
+    variants: [
+        {
+            id: '14.23.1',
+            name: 'Булочка "Ароматная"',
+            components: {
+                butter: 7.92,
+                eggs: 7,
+                flourWheat: 46,
+                oil: 0.1,
+                sugar: 11,
+                yeasts: 2.2
+            },
+            macronutrients: {
+                proteins: 6.6,
+                fats: 8,
+                carbohydrates: 47.9
+            },
+            caloricity: 291
+        }
+    ]
+}
+
+const BULOCHKA_ULITKA: IDish = {
+    id: '14.24',
+    generalOutput: 75,
+    variants: [
+        {
+            id: '14.24.1',
+            name: 'Булочка "Улитка"',
+            components: {
+                butter: 7.1,
+                eggs: 6,
+                flourWheat: 48.6,
+                oil: 0.19,
+                sugar: 8.5,
+                yeasts: 1.9,
+
+            },
+            macronutrients: {
+                proteins: 6.5,
+                fats: 6.8,
+                carbohydrates: 45.3
+            },
+            caloricity: 270
+        }
+    ]
+}
+
+const PANCAKES_W_CURD: IDish = {
+    id: '14.25',
+    generalOutput: 120,
+    variants: [
+        {
+            id: '14.25.1',
+            name: 'Блинчики с творогом (на молоке)',
+            components: {
+                curd: 57,
+                eggs: 8.3,
+                flourWheat: 29.5,
+                milkAndFermentedMilkProducts: 73,
+                oil: 7,
+                sugar: 7.7,
+
+            },
+            macronutrients: {
+                proteins: 9.2,
+                fats: 13.4,
+                carbohydrates: 19.7
+            },
+            caloricity: 287
+        },
+        {
+            id: '14.25.2',
+            name: 'Блинчики с творогом (на воде)',
+            components: {
+                curd: 57,
+                eggs: 8.3,
+                flourWheat: 29.5,
+                oil: 7,
+                sugar: 7.7,
+
+            },
+            macronutrients: {
+                proteins: 9.2,
+                fats: 13.4,
+                carbohydrates: 19.7
+            },
+            caloricity: 287
+        }
+    ]
+}
+
+const BULOCHKA_DOMASHNAYA: IDish = {
+    id: '14.26',
+    generalOutput: 50,
+    variants: [
+        {
+            id: '14.26.1',
+            name: 'Булочка "Домашняя"',
+            components: {
+                butter: 8.38,
+                eggs: 0.95,
+                flourWheat: 33.78,
+                oil: 0.13,
+                sugar: 7.1
+            },
+            macronutrients: {
+                proteins: 5.9,
+                fats: 10.9,
+                carbohydrates: 45.5
+            },
+            caloricity: 305
+        }
+    ]
+}
+
+const VATRUSHKA_IZUMINKA: IDish = {
+    id: '14.27',
+    generalOutput: 100,
+    variants: [
+        {
+            id: '14.27.1',
+            name: 'Ватрушка "Изюминка"',
+            components: {
+                butter: 1.94,
+                eggs: 4.28,
+                flourWheat: 51.27,
+                fruitsDried: 7,
+                oil: 0.25,
+                sourCream: 29.8,
+                sugar: 11.18,
+                yeasts: 1.27
+            },
+            macronutrients: {
+                proteins: 6.5,
+                fats: 8.9,
+                carbohydrates: 53.9
+            },
+            caloricity: 281.3
+        }
+    ]
+}
+
 export const FLOUR_DISHES_ARRAY: IDish[] = [
     DUMPLINGS,
     BOIED_DUMPLINGS,
@@ -2772,5 +2918,10 @@ export const FLOUR_DISHES_ARRAY: IDish[] = [
     PIZZA_STUDENCHESKAYA,
     VATRUSHKI,
     PIZZA_ZVEZDNAYA,
-    VATRUSHKA_BELORUSSKAYA
+    VATRUSHKA_BELORUSSKAYA,
+    BULOCHKA_AROMATNAYA,
+    BULOCHKA_ULITKA,
+    PANCAKES_W_CURD,
+    BULOCHKA_DOMASHNAYA,
+    VATRUSHKA_IZUMINKA
 ]
