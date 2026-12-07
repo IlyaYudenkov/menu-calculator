@@ -560,6 +560,91 @@ const LEMONS_W_SUGAR: IDish = {
     ]
 }
 
+const FRESH_FRUITS_OR_BERRIES: IDish = {
+    id: 'kids-14.23',
+    generalOutput: 100,
+    variants: [
+        {
+            id: 'kids-14.23.1',
+            name: 'Яблоки свежие',
+            components: {
+                fruits: 100,
+            },
+            macronutrients: {
+                proteins: 0.4,
+                fats: 0.4,
+                carbohydrates: 9.8
+            },
+            caloricity: 45
+        },
+        {
+            id: 'kids-14.23.2',
+            name: 'Груши свежие',
+            components: {
+                fruits: 100,
+            },
+            macronutrients: {
+                proteins: 0.4,
+                fats: 0.3,
+                carbohydrates: 9.5
+            },
+            caloricity: 42
+        },
+        {
+            id: 'kids-14.23.3',
+            name: 'Бананы свежие',
+            components: {
+                fruits: 100,
+            },
+            macronutrients: {
+                proteins: 1.05,
+                fats: 0.07,
+                carbohydrates: 13.4
+            },
+            caloricity: 62
+        },
+        {
+            id: 'kids-14.23.4',
+            name: 'Абрикосы/персики свежие',
+            components: {
+                fruits: 100,
+            },
+            macronutrients: {
+                proteins: 0.4,
+                fats: 0.1,
+                carbohydrates: 6.3
+            },
+            caloricity: 28
+        },
+        {
+            id: 'kids-14.23.5',
+            name: 'Виноград свежий',
+            components: {
+                fruits: 100,
+            },
+            macronutrients: {
+                proteins: 0.4,
+                fats: 0.1,
+                carbohydrates: 10.5
+            },
+            caloricity: 45
+        },
+        {
+            id: 'kids-14.23.6',
+            name: 'Апельсины свежие',
+            components: {
+                fruits: 100,
+            },
+            macronutrients: {
+                proteins: 0.9,
+                fats: 0.2,
+                carbohydrates: 8.1
+            },
+            caloricity: 43
+        }
+    ]
+}
+
 export const SWEET_DISHES_KINDERGARTEN_ARRAY: IDish[] = [
     FRESH_CHERRIES_COMPOTE,
     FRESH_PEARS_COMPOTE,
@@ -582,5 +667,6 @@ export const SWEET_DISHES_KINDERGARTEN_ARRAY: IDish[] = [
     FRUIT_N_BERRY_MOUSSE_MADE_W_SEMOLINA,
     PRUNES_IN_MILK,
     BAKED_APPLES,
-    LEMONS_W_SUGAR
+    LEMONS_W_SUGAR,
+    FRESH_FRUITS_OR_BERRIES
 ]

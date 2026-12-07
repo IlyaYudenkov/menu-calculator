@@ -485,11 +485,11 @@ const DRINK_COCOA_W_MILK: IDish = {
 }
 
 const JUICES: IDish = {
-    id: '13.16',
+    id: 'kids-15.19',
     generalOutput: 200,
     variants: [
         {
-            id: '13.16.1',
+            id: 'kids-15.19.1',
             name: 'Сок мультифруктовый',
             components: {
                 juices: 200
@@ -502,7 +502,7 @@ const JUICES: IDish = {
             caloricity: 45
         },
         {
-            id: '13.16.2',
+            id: 'kids-15.19.2',
             name: 'Сок яблочный',
             components: {
                 juices: 200
@@ -515,7 +515,7 @@ const JUICES: IDish = {
             caloricity: 45
         },
         {
-            id: '13.16.3',
+            id: 'kids-15.19.3',
             name: 'Сок апельсиновый',
             components: {
                 juices: 200
@@ -531,11 +531,11 @@ const JUICES: IDish = {
 }
 
 const YOGURT: IDish = {
-    id: '13.17',
+    id: 'kids-15.20',
     generalOutput: 200,
     variants: [
         {
-            id: '13.17.1',
+            id: 'kids-15.20.1',
             name: 'Йогурт 2.5%',
             components: {
                 milkAndFermentedMilkProducts: 200
@@ -548,7 +548,7 @@ const YOGURT: IDish = {
             caloricity: 54
         },
         {
-            id: '13.17.1',
+            id: 'kids-15.20.2',
             name: 'Йогурт 3.2%',
             components: {
                 milkAndFermentedMilkProducts: 200

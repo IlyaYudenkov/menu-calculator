@@ -381,6 +381,52 @@ const APPLE_SAUSE: IDish = {
     ]
 }
 
+const SOUR_CREAM: IDish = {
+    id: '11.18',
+    generalOutput: 10,
+    variants: [
+        {
+            id: '11.18.1',
+            name: 'Сметана 15%',
+            components: {
+                milkAndFermentedMilkProducts: 10
+            },
+            macronutrients: {
+                proteins: 2.7,
+                fats: 15,
+                carbohydrates: 2.9
+            },
+            caloricity: 160
+        },
+        {
+            id: '11.18.2',
+            name: 'Сметана 18%',
+            components: {
+                milkAndFermentedMilkProducts: 10
+            },
+            macronutrients: {
+                proteins: 2.6,
+                fats: 18,
+                carbohydrates: 2.9
+            },
+            caloricity: 180
+        },
+        {
+            id: '11.18.3',
+            name: 'Сметана 20%',
+            components: {
+                milkAndFermentedMilkProducts: 10
+            },
+            macronutrients: {
+                proteins: 2.5,
+                fats: 20,
+                carbohydrates: 2.9
+            },
+            caloricity: 200
+        }
+    ]
+}
+
 export const SAUSES_ARRAY: IDish[] = [
     RED_MAIN_SAUSE,
     WHITE_MAIN_SAUSE,
@@ -398,5 +444,6 @@ export const SAUSES_ARRAY: IDish[] = [
     CHOCOLATE_SAUSE,
     APRICOT_SAUSE_FROM_DRIED_APRICOTS,
     CRANBERRY_SAUSE,
-    APPLE_SAUSE
+    APPLE_SAUSE,
+    SOUR_CREAM
 ]

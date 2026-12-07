@@ -6,7 +6,7 @@ const FRESH_FRUITS_OR_BERRIES: IDish = {
     variants: [
         {
             id: '12.1.1',
-            name: 'Плоды или ягоды свежие (яблоки)',
+            name: 'Яблоки свежие',
             components: {
                 fruits: 100,
             },
@@ -19,7 +19,7 @@ const FRESH_FRUITS_OR_BERRIES: IDish = {
         },
         {
             id: '12.1.2',
-            name: 'Плоды или ягоды свежие (груши)',
+            name: 'Груши свежие',
             components: {
                 fruits: 100,
             },
@@ -32,7 +32,7 @@ const FRESH_FRUITS_OR_BERRIES: IDish = {
         },
         {
             id: '12.1.3',
-            name: 'Плоды или ягоды свежие (бананы)',
+            name: 'Бананы свежие',
             components: {
                 fruits: 100,
             },
@@ -45,7 +45,7 @@ const FRESH_FRUITS_OR_BERRIES: IDish = {
         },
         {
             id: '12.1.4',
-            name: 'Плоды или ягоды свежие (абрикосы, персики)',
+            name: 'Абрикосы/персики свежие',
             components: {
                 fruits: 100,
             },
@@ -58,7 +58,7 @@ const FRESH_FRUITS_OR_BERRIES: IDish = {
         },
         {
             id: '12.1.5',
-            name: 'Плоды или ягоды свежие (виноград)',
+            name: 'Виноград свежий',
             components: {
                 fruits: 100,
             },
@@ -68,6 +68,19 @@ const FRESH_FRUITS_OR_BERRIES: IDish = {
                 carbohydrates: 10.5
             },
             caloricity: 45
+        },
+        {
+            id: '12.1.6',
+            name: 'Апельсины свежие',
+            components: {
+                fruits: 100,
+            },
+            macronutrients: {
+                proteins: 0.9,
+                fats: 0.2,
+                carbohydrates: 8.1
+            },
+            caloricity: 43
         }
     ]
 }
