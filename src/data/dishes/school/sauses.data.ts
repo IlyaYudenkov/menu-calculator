@@ -427,6 +427,26 @@ const SOUR_CREAM: IDish = {
     ]
 }
 
+const APPLE_JAM: IDish = {
+    id: '11.19',
+    generalOutput: 10,
+    variants: [
+        {
+            id: '11.19.1',
+            name: 'Яблочное повидло',
+            components: {
+                confectioneryProducts: 10
+            },
+            macronutrients: {
+                proteins: 0,
+                fats: 0,
+                carbohydrates: 61
+            },
+            caloricity: 244
+        }
+    ]
+}
+
 export const SAUSES_ARRAY: IDish[] = [
     RED_MAIN_SAUSE,
     WHITE_MAIN_SAUSE,
@@ -445,5 +465,6 @@ export const SAUSES_ARRAY: IDish[] = [
     APRICOT_SAUSE_FROM_DRIED_APRICOTS,
     CRANBERRY_SAUSE,
     APPLE_SAUSE,
-    SOUR_CREAM
+    SOUR_CREAM,
+    APPLE_JAM
 ]
